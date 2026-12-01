@@ -1,0 +1,12 @@
+{
+  "heartbeats": [
+    {"name": "licence-desk", "file": "heartbeats/licence-desk", "max_age_min": 100, "active": "09:00-22:00"},
+    {"name": "ops-daily-check", "file": "heartbeats/ops-daily-check", "max_age_min": 1500}
+  ],
+  "timers": [
+    {"owner": "dispatcher", "what": "heartbeat check + relay sweep, every 2 hours", "expires": "2026-01-16"},
+    {"owner": "licence-desk", "what": "inbox sweep, hourly", "expires": "2026-01-12"},
+    {"owner": "content", "what": "one-off: check the drafts on Thursday", "expires": "2026-01-08"},
+    {"owner": "app task list", "what": "keep-alive, twice a day (durable)", "expires": null}
+  ]
+}
